@@ -40,11 +40,35 @@
 
 				<!-- Paste paragraphs below, each wrapped in <p>...</p> -->
 				<p>
-					PARAGRAPH
+					Our project is about HIV/AIDS and inequities in its impact on the United States. We source our datasets from AIDSVu, which is a program developed and maintained by Emory University’s Rollins School of Public Health in partnership with Gilead Sciences and the Center for AIDS Research at Emory University. The program pulls data from the Centers for Disease Control and Prevention (CDC) in conjunction with local health departments to provide insight into the HIV epidemic at the zip code, city, and state level. As the data is pulled from the CDC, which is a federal agency, funding for the datasets is via public tax revenue.
 				</p>
 
 				<p>
-					ANOTHER PARAGRAPH
+					In particular, we are seeking to use their 2024 datasets, as this is their most recent year with thorough data coverage. We would like to incorporate the following datasets into our project: State Linkage to Care, Late Diagnoses, and Mortality.
+				</p>
+
+				<p>
+					The State Linkage to Care dataset contains data by state listing the number and percentage of persons diagnosed with HIV and linked to HIV care, along with columns stratifying these counts/percentages by race, gender, and age. This should help us have a better understanding of how access to care affects people afflicted with HIV, and importantly, what variables (race, gender, age) influence this the most. However, this dataset does not help illuminate cases of undiagnosed HIV patients or jurisdictions in which reporting is poor (ie., Idaho having 0 columns of usable data).
+				</p>
+
+				<p>
+					The Late Diagnoses dataset contains data by state listing the number and percent of persons diagnosed late with HIV, with columns stratifying these counts by race. This helps us find cases where public health evidently fell short in diagnosing HIV in a timely manner, and understand more where public care may be falling short. Because this dataset has fairly low counts by state, however, there is a significant risk of underreporting for some populations (ie., many values are as low as 0 or 1), and the percentages given are less reliable. There is also no stratification by other variables than race, which means that many confounding variables (ie., wealth, age, gender) may go unaccounted for. Furthermore, after inspecting this dataset via Tableau, we found that while there is no missing/unreported data for white populations in each state, there are instances of missing data in every other group (Hispanic, Black, Other). This can signal that the experiences of POC communities are not properly represented by this dataset.
+				</p>
+
+				<p>
+					The Mortality dataset contains counts and rates of death in 2024 among people who were diagnosed with HIV. The columns include overall figures and breakdowns by sex (M/F), race/ethnicity (White, Black, Hispanic, Asian, American Indian/Alaska Natives, Native Hawaiian/Other Pacific Islander, multiple races), and age groups (13-24, 25-34, 35-44, 45-54, 55-64, >65). The dataset also includes death counts and percentages by recorded HIV transmission category: male-to-male sexual contact, drug use, drug use combined with male-to-male sexual contact, and other transmission methods. Each record includes year, geographic ID, state name, and state abbreviation. Rate-stability indicators identify whether the reported rate will meet the source's reliability criteria. Notably, because the data does not distinguish between causes of death, the data does not directly represent deaths caused by HIV or AIDS.
+				</p>
+
+				<p>
+					While these datasets cover important information regarding the demographics of those impacted by HIV, they do not provide insight into unstable housing populations or specific treatment outcomes. Because the data is dependent on a last known address or residence at the time of diagnosis, individuals experiencing homelessness or living in temporary shelters are excluded from the dataset. The linkage to care dataset provides insight into what percentage of individuals have been given access to care, but lacks data points for exactly what type of care patients were linked to (antiretroviral therapy prescriptions), as well as concurrent conditions like mental illness or diabetes.
+				</p>
+
+				<p>
+					The choice of stratification columns is notable, also. While AIDSVu does provide stratification by race and also sometimes gender or age, additional confounding variables such as wealth, religion, or urban vs. rural living are unaccounted for and could be muddying the data that is provided.
+				</p>
+
+				<p>
+					Using this dataset provides us with a fairly broad view of HIV/AIDS and its impacts in the US, albeit with limitations on scope and the impacts of some variables due to data collection. The dataset leaves behind the stories of people who are unhoused, people who are never diagnosed, and people who are simply never surveyed.
 				</p>
 
 
