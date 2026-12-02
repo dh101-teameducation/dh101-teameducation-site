@@ -11,6 +11,10 @@
 		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
 		<link rel="stylesheet" href="assets/css/main.css" />
 		<style>
+			/* Banner image: square crop (top cropped), credit centered right under it */
+			#banner .image { align-self: flex-start; }
+			#banner .image img { height: auto; aspect-ratio: 1 / 1; object-fit: cover; object-position: center bottom; display: block; }
+			#banner .image .image-credit { display: block; text-align: center; font-size: 0.75em; margin-top: 0.75em; }
 			/* One feature per row instead of two columns */
 			.features.single-column { margin-left: 0 !important; width: 100% !important; }
 			.features.single-column article { width: 100%; margin-left: 0 !important; margin-right: 0 !important; margin-bottom: 3em !important; }
@@ -49,7 +53,8 @@
 										<p>In the U.S., AIDS/HIV first gained notoriety in the early 1980s as it spread rapidly and began to grow into an epidemic. As it spread and altered the lives of millions, panic ensued, and despite public health efforts on both the state and federal level to save lives and educate the masses, AIDS/HIV grew into one of the largest and most consequential public health crises in American history. Today, AIDS/HIV continues to persist as a crucial issue in public health; however, as healthcare technologies and solutions have improved, HIV is now a treatable and livable condition. As a result, HIV outcomes in the U.S. today vary widely by a number of factors, including race, gender, age, and state among others. A Snapshot of AIDS/HIV in America seeks to analyze the data to see which inequalities persist the most severely, and where public health policy may be falling short.</p>
 									</div>
 									<span class="image object">
-										<img src="images/pic10.jpg" alt="" />
+										<img src="images/AIDS_Memory_Quilt.avif" alt="The AIDS Memorial Quilt" />
+										<span class="image-credit">Image: <em>AIDS Memorial Quilt</em>, New-York Historical Society. <a href="https://www.nyhistory.org/exhibitions/aids-memorial-quilt" target="_blank">nyhistory.org/exhibitions/aids-memorial-quilt</a>.</span>
 									</span>
 								</section>
 
@@ -122,12 +127,11 @@
 										<li><a href="index.html">Home</a></li>
 										<li><a href="datacritique.html">Data Critique</a></li>
 										<li><a href="narrative.html">Narrative</a></li>
-										<li><a href="#">Conclusion</a></li>
 										<li>
 											<span class="opener">About Us</span>
 											<ul>
 												<li><a href="ourteam.html">Our Team</a></li>
-												<li><a href="#">Sourcing, Processing, and Presenting</a></li>
+												<li><a href="spp.html">Sourcing, Processing, and Presenting</a></li>
 												<li><a href="bibliography.html">Bibliography</a></li>
 											</ul>
 										</li>

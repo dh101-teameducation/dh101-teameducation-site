@@ -1,0 +1,122 @@
+<!DOCTYPE HTML>
+<!--
+	Editorial by HTML5 UP
+	html5up.net | @ajlkn
+	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
+-->
+<html>
+<head>
+	<title>A Snapshot of HIV/AIDS in America</title>
+	<meta charset="utf-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+	<link rel="stylesheet" href="assets/css/main.css" />
+</head>
+<body class="is-preload">
+
+<!-- Wrapper -->
+<div id="wrapper">
+
+	<!-- Main -->
+	<div id="main">
+		<div class="inner">
+
+			<!-- Header -->
+			<header id="header">
+				<a href="index.html" class="logo"><strong>Editorial</strong> by HTML5 UP</a>
+				<ul class="icons">
+					<li><a href="#" class="icon brands fa-twitter"><span class="label">Twitter</span></a></li>
+					<li><a href="#" class="icon brands fa-facebook-f"><span class="label">Facebook</span></a></li>
+					<li><a href="#" class="icon brands fa-snapchat-ghost"><span class="label">Snapchat</span></a></li>
+					<li><a href="#" class="icon brands fa-instagram"><span class="label">Instagram</span></a></li>
+					<li><a href="#" class="icon brands fa-medium-m"><span class="label">Medium</span></a></li>
+				</ul>
+			</header>
+
+			<!-- Content -->
+			<section>
+				<header class="main">
+					<h1>Sourcing, Processing, and Presenting</h1>
+				</header>
+			</section>
+
+			<!-- Sourcing -->
+			<section>
+				<header>
+					<h2>Sourcing</h2>
+				</header>
+				<p>A Snapshot of HIV/AIDS in America focuses on statistical trends in available HIV data from 2014 to 2024. All of our datasets come from AIDSVu, a free, interactive mapping tool and database that tracks the HIV epidemic in the United States. Emory University's Rollins School of Public Health runs AIDSVu, in partnership with Gilead Sciences, Inc. and Emory's Center for AIDS Research (CFAR).</p>
+				<p>It is noteworthy here that the data from AIDSVu is collected via surveys of residences (households, apartment complexes, etc.), conducted by public health agencies and not AIDSVu itself. When a person is diagnosed with HIV, the diagnosis is reported to the state or local health department, which will send these case reports to the Centers for Disease Control and Prevention (CDC) to remove duplicate records, check the data for quality, and then release it to AIDSVu. Because every state reports through the same national system, the numbers can be compared across states. We chose AIDSVu for this reason, and because it breaks the data down by state, race/ethnicity, and sex, which is exactly what our research questions are looking into. For this evaluation, we used three indicators: late diagnoses, linkage to care, and mortality.</p>
+				<p>Because of the nature of surveys and how the data is collected, our dataset has limits. They only include people who have been diagnosed, so people living with HIV who have never been tested aren't included in the population. Those people are more likely to belong to groups with less access to healthcare, so it is possible that our figures understate the very inequalities we study. Sex is recorded as sex at birth, and there are no gender identity data beyond just female and male, so any individuals who deviate from these classifications are not included in the dataset either. Linkage-to-care data are only available for states with complete lab reporting, and small counts are hidden for privacy. Even so, AIDSVu is one of the most complete and consistent public sources of HIV data, and we believe it can still show meaningful patterns.</p>
+			</section>
+
+			<!-- Processing -->
+			<section>
+				<header>
+					<h2>Processing</h2>
+				</header>
+				<p>The raw data from AIDSVu comes in the form of Excel sheets; as the data was already well-formatted, initial data cleaning was largely unnecessary. We filtered each dataset to 2024, kept only the variables relevant to our research questions, and combined datasets by state where a visualization needed more than one measure. Hidden or missing values were left blank rather than set to zero, so missing data isn't mistaken for no cases.</p>
+				<p>Our project leverages a variety of digital tools in creating the data visualizations seen. Social Explorer was used for mapping displays, and a combination of Tableau and RStudio was used for other data visualizations. Data across datasets were collected and combined as necessary to fit visualizations individually.</p>
+				<p>Social Explorer and Tableau were selected due to their friendly GUI and thus used whenever possible. Conversely, RStudio was used for more complex statistical operations and detailed visualizations.</p>
+			</section>
+
+			<!-- Presenting -->
+			<section>
+				<header>
+					<h2>Presenting</h2>
+				</header>
+				<p>We built the website in HTML5, starting from the Editorial template by HTML5 UP, which we chose for its clean layout and browser-friendly design. The Social Explorer maps and Tableau charts are embedded directly in the pages, so readers can hover, filter, and explore the visualizations. The site is hosted for free on GitHub Pages, which also gives our team version control and keeps the project publicly available.</p>
+			</section>
+
+		</div>
+	</div>
+
+	<!-- Sidebar -->
+	<div id="sidebar">
+		<div class="inner">
+
+			<!-- Search -->
+			<section id="search" class="alt">
+				<form method="post" action="#">
+					<input type="text" name="query" id="query" placeholder="Search" />
+				</form>
+			</section>
+
+			<!-- Menu -->
+			<nav id="menu">
+				<header class="major">
+					<h2>Menu</h2>
+				</header>
+				<ul>
+					<li><a href="index.html">Home</a></li>
+					<li><a href="datacritique.html">Data Critique</a></li>
+					<li><a href="narrative.html">Narrative</a></li>
+					<li>
+						<span class="opener">About Us</span>
+						<ul>
+							<li><a href="ourteam.html">Our Team</a></li>
+							<li><a href="spp.html">Sourcing, Processing, and Presenting</a></li>
+							<li><a href="bibliography.html">Bibliography</a></li>
+						</ul>
+					</li>
+				</ul>
+			</nav>
+
+			<!-- Footer -->
+			<footer id="footer">
+				<p class="copyright">&copy; Untitled. All rights reserved. Demo Images: <a href="https://unsplash.com">Unsplash</a>. Design: <a href="https://html5up.net">HTML5 UP</a>.</p>
+			</footer>
+
+		</div>
+	</div>
+
+</div>
+
+<!-- Scripts -->
+<script src="assets/js/jquery.min.js"></script>
+<script src="assets/js/browser.min.js"></script>
+<script src="assets/js/breakpoints.min.js"></script>
+<script src="assets/js/util.js"></script>
+<script src="assets/js/main.js"></script>
+
+</body>
+</html>
