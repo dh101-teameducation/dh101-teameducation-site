@@ -4,17 +4,20 @@
 	html5up.net | @ajlkn
 	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
 -->
-<html>
+<html lang="en">
 	<head>
-		<title>A Snapshot of HIV/AIDS in America</title>
+		<title>Home | A Snapshot of HIV/AIDS in America</title>
 		<meta charset="utf-8" />
 		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
 		<link rel="stylesheet" href="assets/css/main.css" />
+	<link rel="stylesheet" href="assets/css/custom.css" />
 		<style>
 			/* Banner image: square crop (top cropped), credit centered right under it */
 			#banner .image { align-self: flex-start; }
 			#banner .image img { height: auto; aspect-ratio: 1 / 1; object-fit: cover; object-position: center bottom; display: block; }
 			#banner .image .image-credit { display: block; text-align: center; font-size: 0.75em; margin-top: 0.75em; }
+			/* Centered section headings */
+			header.centered { text-align: center; }
 			/* One feature per row instead of two columns */
 			.features.single-column { margin-left: 0 !important; width: 100% !important; }
 			.features.single-column article { width: 100%; margin-left: 0 !important; margin-right: 0 !important; margin-bottom: 3em !important; }
@@ -32,14 +35,7 @@
 
 							<!-- Header -->
 								<header id="header">
-									<a href="index.html" class="logo"><strong>Editorial</strong> by HTML5 UP</a>
-									<ul class="icons">
-										<li><a href="#" class="icon brands fa-twitter"><span class="label">Twitter</span></a></li>
-										<li><a href="#" class="icon brands fa-facebook-f"><span class="label">Facebook</span></a></li>
-										<li><a href="#" class="icon brands fa-snapchat-ghost"><span class="label">Snapchat</span></a></li>
-										<li><a href="#" class="icon brands fa-instagram"><span class="label">Instagram</span></a></li>
-										<li><a href="#" class="icon brands fa-medium-m"><span class="label">Medium</span></a></li>
-									</ul>
+									<a href="index.html" class="logo"><strong>Homepage</strong></a>
 								</header>
 
 							<!-- Banner -->
@@ -54,13 +50,13 @@
 									</div>
 									<span class="image object">
 										<img src="images/AIDS_Memory_Quilt.avif" alt="The AIDS Memorial Quilt" />
-										<span class="image-credit">Image: <em>AIDS Memorial Quilt</em>, New-York Historical Society. <a href="https://www.nyhistory.org/exhibitions/aids-memorial-quilt" target="_blank">nyhistory.org/exhibitions/aids-memorial-quilt</a>.</span>
+										<span class="image-credit">Image: <em>AIDS Memorial Quilt</em>, New-York Historical Society. <a href="https://www.nyhistory.org/exhibitions/aids-memorial-quilt" target="_blank">New-York Historical Society exhibition page</a>.</span>
 									</span>
 								</section>
 
 							<!-- Existing Literature -->
 								<section>
-									<header>
+									<header class="centered">
 										<h2>Existing Literature</h2>
 									</header>
 									<p>As one of America’s largest public health crises, HIV/AIDS has been studied and discussed by journalists and researchers alike for decades. However, while the epidemic has been known for decades now to disproportionately affect marginalized populations, analyses on the specificities of these inequalities across various axes are limited. This research project seeks to help illuminate and show a national picture of present-day HIV/AIDS and its impacts across a variety of potential viewpoints.</p>
@@ -68,7 +64,7 @@
 
 							<!-- Significance -->
 								<section>
-									<header>
+									<header class="centered">
 										<h2>Significance</h2>
 									</header>
 									<p>Since the 1990s, HIV/AIDS has been one of the most important, severe, and publicly discussed public health crises in the United States. While at times overshadowed in the news cycle in recent years by other public health crises such as COVID-19, HIV/AIDS continues to affect hundreds of thousands in the U.S. and many more millions worldwide. Further understanding of its impacts and nuances remains highly important, and A Snapshot of AIDS/HIV in America seeks to help educate readers on how these impacts are distributed across and affect everyday Americans.</p>
@@ -76,28 +72,28 @@
 
 							<!-- Section -->
 								<section>
-									<header class="major">
+									<header class="major centered">
 										<h2>Research Questions</h2>
 									</header>
 									<div class="features single-column">
 										<article>
-											<span class="icon fa-gem"></span>
+											<span class="icon solid fa-pencil-alt"></span>
 											<div class="content">
-												<h3>1</h3>
+												<h3>Late Diagnosis</h3>
 												<p>How does the percentage of late HIV diagnoses vary across racial and ethnic groups and gender groups across states, and what patterns of unequal diagnostic timing emerge across states?</p>
 											</div>
 										</article>
 										<article>
-											<span class="icon solid fa-paper-plane"></span>
+											<span class="icon solid fa-hand-holding-medical"></span>
 											<div class="content">
-												<h3>2</h3>
+												<h3>Linkage to Care</h3>
 												<p>How does the percentage of people linked to HIV care vary across states, and what does this variation reveal about geographic inequalities in timely access to care?</p>
 											</div>
 										</article>
 										<article>
-											<span class="icon solid fa-rocket"></span>
+											<span class="icon solid fa-dizzy"></span>
 											<div class="content">
-												<h3>3</h3>
+												<h3>Mortality</h3>
 												<p>How do mortality patterns differ between the recorded sex categories and racial and ethnic groups across states, and how does the picture change when comparing death counts with mortality rates?</p>
 											</div>
 										</article>
@@ -110,13 +106,6 @@
 				<!-- Sidebar -->
 					<div id="sidebar">
 						<div class="inner">
-
-							<!-- Search -->
-								<section id="search" class="alt">
-									<form method="post" action="#">
-										<input type="text" name="query" id="query" placeholder="Search" />
-									</form>
-								</section>
 
 							<!-- Menu -->
 								<nav id="menu">
@@ -132,17 +121,12 @@
 											<span class="opener">About Us</span>
 											<ul>
 												<li><a href="ourteam.html">Our Team</a></li>
-												<li><a href="spp.html">Sourcing, Processing, and Presenting</a></li>
+												<li><a href="spp.html">Methodology</a></li>
 												<li><a href="bibliography.html">Bibliography</a></li>
 											</ul>
 										</li>
 									</ul>
 								</nav>
-
-							<!-- Footer -->
-								<footer id="footer">
-									<p class="copyright">&copy; Untitled. All rights reserved. Demo Images: <a href="https://unsplash.com">Unsplash</a>. Design: <a href="https://html5up.net">HTML5 UP</a>.</p>
-								</footer>
 
 						</div>
 					</div>

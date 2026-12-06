@@ -4,12 +4,22 @@
 	html5up.net | @ajlkn
 	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
 -->
-<html>
+<html lang="en">
 <head>
-	<title>A Snapshot of HIV/AIDS in America</title>
+	<title>Data Critique | A Snapshot of HIV/AIDS in America</title>
 	<meta charset="utf-8" />
 	<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
 	<link rel="stylesheet" href="assets/css/main.css" />
+	<link rel="stylesheet" href="assets/css/custom.css" />
+	<style>
+		/* Keep images proportional, centered, and sized to fit the text column */
+		.image.object { display: block; text-align: center; margin: 0 0 2em 0; }
+		.image.object img { display: block; width: auto; height: auto; max-width: 100%; max-height: 420px; margin: 0 auto; }
+		.image.object img[src$="AIDSVuLogo.png"] { max-height: 140px; }
+		.image-row { align-items: center; }
+		.image-row .image.object { margin-bottom: 0; }
+		.image.object .image-credit, .image.object .image-label { display: block; text-align: center; font-size: 0.75em; margin-top: 0.75em; }
+	</style>
 </head>
 <body class="is-preload">
 
@@ -22,14 +32,7 @@
 
 			<!-- Header -->
 			<header id="header">
-				<a href="index.html" class="logo"><strong>Editorial</strong> by HTML5 UP</a>
-				<ul class="icons">
-					<li><a href="#" class="icon brands fa-twitter"><span class="label">Twitter</span></a></li>
-					<li><a href="#" class="icon brands fa-facebook-f"><span class="label">Facebook</span></a></li>
-					<li><a href="#" class="icon brands fa-snapchat-ghost"><span class="label">Snapchat</span></a></li>
-					<li><a href="#" class="icon brands fa-instagram"><span class="label">Instagram</span></a></li>
-					<li><a href="#" class="icon brands fa-medium-m"><span class="label">Medium</span></a></li>
-				</ul>
+				<a href="index.html" class="logo"><strong>A Snapshot of HIV/AIDS in America</strong></a>
 			</header>
 
 			<!-- Content -->
@@ -41,6 +44,15 @@
 				<!-- Paste paragraphs below, each wrapped in <p>...</p> -->
 				<p>
 					Our project is about HIV/AIDS and inequities in its impact on the United States. We source our datasets from AIDSVu, which is a program developed and maintained by Emory University’s Rollins School of Public Health in partnership with Gilead Sciences and the Center for AIDS Research at Emory University. The program pulls data from the Centers for Disease Control and Prevention (CDC) in conjunction with local health departments to provide insight into the HIV epidemic at the zip code, city, and state level. As the data is pulled from the CDC, which is a federal agency, funding for the datasets is via public tax revenue.
+				</p>
+
+				<span class="image object">
+					<img src="images/AIDSVuLogo.png" alt="Logo for AIDSVu" />
+					<span class="image-credit">Image: <em>AIDSVu Logo</em>, AIDSVu (sourced by Emory University). <a href="https://aidsvu.org/" target="_blank" rel="noopener">AIDSVu website</a></span>
+				</span>
+
+				<p>
+
 				</p>
 
 				<p>
@@ -71,6 +83,23 @@
 					Using this dataset provides us with a fairly broad view of HIV/AIDS and its impacts in the US, albeit with limitations on scope and the impacts of some variables due to data collection. The dataset leaves behind the stories of people who are unhoused, people who are never diagnosed, and people who are simply never surveyed.
 				</p>
 
+				<div class="row gtr-uniform image-row">
+					<div class="col-6 col-12-small">
+					<span class="image object">
+						<img src="images/testingProcess1.jpg" alt="In the lab, looking at different samples and testing" />
+						<span class="image-credit">Image: <em>CDC</em>, In the lab, looking at different samples and testing.</span>
+						<span class="image-label"><a href="https://wwwn.cdc.gov/phil/Details.aspx?pid=10025" target="_blank">CDC Public Health Image Library, image 10025</a></span>
+					</span>
+					</div>
+					<div class="col-6 col-12-small">
+					<span class="image object">
+						<img src="images/testingProcess2.jpg" alt="In the lab, collecting samples" />
+						<span class="image-credit">Image: <em>CDC</em>, In the lab, collecting samples.</span>
+						<span class="image-label"><a href="https://wwwn.cdc.gov/phil/Details.aspx?pid=24857" target="_blank">CDC Public Health Image Library, image 24857</a></span>
+					</span>
+					</div>
+				</div>
+
 
 			</section>
 
@@ -80,13 +109,6 @@
 	<!-- Sidebar -->
 	<div id="sidebar">
 		<div class="inner">
-
-			<!-- Search -->
-			<section id="search" class="alt">
-				<form method="post" action="#">
-					<input type="text" name="query" id="query" placeholder="Search" />
-				</form>
-			</section>
 
 			<!-- Menu -->
 			<nav id="menu">
@@ -102,17 +124,12 @@
 						<span class="opener">About Us</span>
 						<ul>
 							<li><a href="ourteam.html">Our Team</a></li>
-							<li><a href="spp.html">Sourcing, Processing, and Presenting</a></li>
+							<li><a href="spp.html">Methodology</a></li>
 							<li><a href="bibliography.html">Bibliography</a></li>
 						</ul>
 					</li>
 				</ul>
 			</nav>
-
-			<!-- Footer -->
-			<footer id="footer">
-				<p class="copyright">&copy; Untitled. All rights reserved. Demo Images: <a href="https://unsplash.com">Unsplash</a>. Design: <a href="https://html5up.net">HTML5 UP</a>.</p>
-			</footer>
 
 		</div>
 	</div>
