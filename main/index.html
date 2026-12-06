@@ -16,6 +16,14 @@
 			#banner .image { align-self: flex-start; }
 			#banner .image img { height: auto; aspect-ratio: 1 / 1; object-fit: cover; object-position: center bottom; display: block; }
 			#banner .image .image-credit { display: block; text-align: center; font-size: 0.75em; margin-top: 0.75em; }
+			/* Phones/portrait: let the image box grow to fit the square image + credit instead of the template's fixed height */
+			@media screen and (orientation: portrait) {
+				#banner .image { height: auto; min-height: 0; max-height: none; margin-bottom: 3em; }
+				#banner .image img { width: 100%; }
+			}
+			@media screen and (orientation: portrait) and (max-width: 480px) {
+				#banner .image { max-height: none; }
+			}
 			/* Centered section headings */
 			header.centered { text-align: center; }
 			/* One feature per row instead of two columns */
