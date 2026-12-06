@@ -24,6 +24,13 @@
 			@media screen and (orientation: portrait) and (max-width: 480px) {
 				#banner .image { max-height: none; }
 			}
+			/* Phones: center all home page content (title, Introduction, text, research questions) */
+			@media screen and (max-width: 736px) {
+				#main .inner > section, #banner .content, #banner .content header { text-align: center; }
+				#banner h1, #banner h2 { text-align: center; }
+				.features.single-column article { flex-direction: column; align-items: center; text-align: center; }
+				.features.single-column article .icon { margin: 0 0 1.5em 0; }
+			}
 			/* Centered section headings */
 			header.centered { text-align: center; }
 			/* One feature per row instead of two columns */
