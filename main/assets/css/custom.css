@@ -1,0 +1,4 @@
+/* Site-specific overrides: higher-contrast text and links (WCAG AA, 4.5:1 on white) */
+body, input, select, textarea { color: #5f676d; }
+a { color: #c62f2f; }
+a:hover { border-bottom-color: #c62f2f; color: #c62f2f !important; }
